@@ -59,9 +59,5 @@ if (form) {
     document.getElementById('form-note').textContent = 'Opening WhatsApp with your audit request pre-filled…';
     window.open('https://wa.me/919779752889?text=' + encodeURIComponent(auditText()), '_blank', 'noopener');
   });
-  document.getElementById('audit-email').addEventListener('click', () => {
-    if (!form.reportValidity()) return;
-    location.href = 'mailto:hello@scayllo.com?subject=' + encodeURIComponent('Free AI Lead Audit') + '&body=' + encodeURIComponent(auditText());
-  });
 }
 document.getElementById('year').textContent = new Date().getFullYear();
