@@ -51,7 +51,7 @@ if (toggle && mainNav) {
 const form = document.getElementById('audit-form');
 function auditText() {
   const d = new FormData(form);
-  return `Hi Scayllo, I want a free AI lead audit.\nName: ${d.get('name')}\nBusiness: ${d.get('business')}\nIndustry: ${d.get('industry')}\nPhone/WhatsApp: ${d.get('phone')}\nEnquiries today: ${d.get('message') || '-'}`;
+  return `Hi Scayllo, I want a free AI lead audit.\nName: ${d.get('name')}\nBusiness: ${d.get('business')}\nIndustry: ${d.get('industry')}\nCountry: ${d.get('country')}\nPhone/WhatsApp: ${d.get('phone')}\nEnquiries today: ${d.get('message') || '-'}`;
 }
 if (form) {
   form.addEventListener('submit', e => {

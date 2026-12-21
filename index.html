@@ -18,6 +18,7 @@
   <nav id="main-nav" class="main-nav">
     <a href="#workers">AI Workers</a>
     <a href="#industries">Industries</a>
+    <a href="#countries">Countries</a>
     <a href="#why-scayllo">Why Scayllo</a>
     <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
@@ -28,14 +29,15 @@
 <main id="top">
   <section class="hero">
     <div class="hero-copy">
-      <p class="pill">● For local service businesses worldwide</p>
+      <p class="pill">● For local service businesses in 20+ countries</p>
       <h1>Never miss a <em>WhatsApp</em> or call lead again.</h1>
-      <p class="lead">Scayllo sets up AI workers for businesses that live on enquiries and appointments — instant replies, smart qualification, booking and follow-up, in the language your customers actually use.</p>
+      <p class="lead">Scayllo sets up AI workers for businesses that live on enquiries and appointments — instant replies, smart qualification, booking and follow-up, in the language your customers actually use — across India, the United States, the United Kingdom, Canada, Australia and other markets listed below.</p>
       <div class="cta-row">
         <a class="btn" href="#audit">Get Free AI Lead Audit</a>
         <a class="btn btn-ghost" href="https://app.getgabs.com/register?ref=SAC6267" target="_blank" rel="noopener sponsored">Start WhatsApp Worker →</a>
       </div>
       <p class="micro">WhatsApp Worker is live now via our partner. Voice, reviews, social, SEO, ads, websites and CRM are offered through partner fulfilment — scope and price confirmed before you pay. No fake promises, no guaranteed leads.</p>
+      <p class="micro"><a href="#countries">See countries served →</a> Availability, pricing and support vary by country and are confirmed before you pay.</p>
       <div class="lang-row"><span>Hindi</span><span>Punjabi</span><span>English</span><span>Industry playbooks</span></div>
     </div>
     <div class="hero-panel" aria-label="Illustrative lead workflow">
@@ -62,7 +64,7 @@
   <section id="workers" class="section">
     <p class="eyebrow">AI Workers</p>
     <h2>One front desk. Every channel covered.</h2>
-    <p class="section-lead">Start with the worker that fixes your biggest leak. Add the rest as a bundle when you are ready.</p>
+    <p class="section-lead">Start with the worker that fixes your biggest leak. Add the rest as a bundle when you are ready. Every service below is offered for the countries listed in <a href="#countries">Countries served</a>, subject to partner availability in your country.</p>
     <div class="grid cards-3">
       <article class="card featured">
         <span class="tag tag-live">Live now</span>
@@ -118,6 +120,21 @@
     <div class="grid cards-2" id="industry-grid"></div>
   </section>
 
+
+  <section id="countries" class="section">
+    <p class="eyebrow">Countries served</p>
+    <h2>All services, for client businesses worldwide</h2>
+    <p class="section-lead">WhatsApp Worker, AI Receptionist &amp; Voice, Reviews &amp; Google Profile, Social, SEO &amp; Ads, Website &amp; CRM and Industry Playbooks are offered to businesses in these markets:</p>
+    <div class="country-grid"><span>India</span><span>United States</span><span>United Kingdom</span><span>Canada</span><span>Australia</span><span>Singapore</span><span>Malaysia</span><span>South Africa</span><span>Nigeria</span><span>Kenya</span><span>Germany</span><span>France</span><span>Spain</span><span>Netherlands</span><span>Ireland</span><span>New Zealand</span><span>Philippines</span><span>Indonesia</span><span>Brazil</span><span>Mexico</span></div>
+    <p class="section-lead"><strong>Other countries on request</strong>, subject to partner availability, WhatsApp/Meta rules, payment and language support.</p>
+    <div class="grid cards-3">
+      <div class="mini-card"><h3>Availability varies</h3><p>Partner coverage, WhatsApp Business API eligibility, voice numbers, ad rules and local regulations differ by country. We check your country during the free audit, before any payment.</p></div>
+      <div class="mini-card"><h3>Pricing varies</h3><p>Indicative pricing on this page is a starting point. Your final price, currency, taxes and Meta conversation charges depend on your country and volume, and are confirmed in writing before you pay.</p></div>
+      <div class="mini-card"><h3>Support &amp; language</h3><p>Guidance is available in Hindi, Punjabi and English. Partner support hours and customer-facing languages vary by country and service, and are confirmed before activation.</p></div>
+    </div>
+    <p class="micro">Meta charges are extra where WhatsApp is used. Referral disclosure: partner links may earn Scayllo a commission at no extra cost to you.</p>
+  </section>
+
   <section id="why-scayllo" class="section split">
     <div>
       <p class="eyebrow">Why not just go direct?</p>
@@ -147,7 +164,7 @@
   <section id="pricing" class="section">
     <p class="eyebrow">Pricing</p>
     <h2>Honest, indicative pricing</h2>
-    <p class="section-lead">Final price, features and terms are confirmed by the partner before purchase. There is no checkout on this site.</p>
+    <p class="section-lead">Final price, features and terms are confirmed by the partner before purchase, and vary by country — see <a href="#countries">Countries served</a>. Meta charges are extra. There is no checkout on this site.</p>
     <div class="grid cards-3">
       <article class="card">
         <h3>WhatsApp Starter</h3>
@@ -187,7 +204,8 @@
       <label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
       <label>Business name<input name="business" required placeholder="Business name"></label>
       <label>Industry<select name="industry" id="industry-select" required></select></label>
-      <label>Phone / WhatsApp number<input name="phone" required autocomplete="tel" placeholder="+91 …"></label>
+      <label>Country<select name="country" required><option value="">Select your country</option><option>India</option><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Singapore</option><option>Malaysia</option><option>South Africa</option><option>Nigeria</option><option>Kenya</option><option>Germany</option><option>France</option><option>Spain</option><option>Netherlands</option><option>Ireland</option><option>New Zealand</option><option>Philippines</option><option>Indonesia</option><option>Brazil</option><option>Mexico</option><option>Other country (on request)</option></select></label>
+      <label>Phone / WhatsApp number<input name="phone" required autocomplete="tel" placeholder="Include country code, e.g. +1, +44, +91 …"></label>
       <label>Where do enquiries come from today?<textarea name="message" rows="4" placeholder="e.g. WhatsApp, calls, Instagram, walk-ins — and where replies get delayed"></textarea></label>
       <div class="cta-row">
         <button class="btn" type="submit">Send via WhatsApp</button>
@@ -206,7 +224,8 @@
       <details><summary>Will AI replace my staff?</summary><p>No. It handles first replies, routine questions, booking and follow-up. Anything sensitive, complex or high-value is handed to your team.</p></details>
       <details><summary>Do you guarantee leads or sales?</summary><p>No. Anyone guaranteeing that is guessing. We guarantee a clear setup, honest pricing and a workflow you can inspect in real conversations.</p></details>
       <details><summary>What does WhatsApp cost in total?</summary><p>Partner plans are indicatively from ₹699/month in India or $15/month international, plus Meta conversation charges which depend on volume and country. Confirm the live price on the partner page before paying.</p></details>
-      <details><summary>Can you work with my business outside India?</summary><p>Yes — Scayllo is built for client businesses worldwide. Partner availability, WhatsApp rules and charges vary by country and are checked during the audit.</p></details>
+      <details><summary>Which countries do you serve?</summary><p>India, United States, United Kingdom, Canada, Australia, Singapore, Malaysia, South Africa, Nigeria, Kenya, Germany, France, Spain, Netherlands, Ireland, New Zealand, Philippines, Indonesia, Brazil and Mexico — plus other countries on request, subject to partner availability, WhatsApp/Meta rules, payment and language support. See <a href="#countries">Countries served</a>.</p></details>
+      <details><summary>Is every service available in my country?</summary><p>Not always. Availability, pricing, currency, taxes, Meta charges, voice numbers, ad rules and support hours vary by country and service. We confirm exactly what is available for your country during the free audit, before you pay anything.</p></details>
       <details><summary>What about legal, medical or financial advice?</summary><p>AI workers never give legal, medical or regulated financial advice. They capture enquiries, book consultations and hand over to qualified humans.</p></details>
     </div>
   </section>
@@ -225,7 +244,8 @@
   <div class="footer-grid">
     <div><a class="logo" href="#top">Scayllo<span>.</span></a><p>AI workers for local service businesses worldwide.</p></div>
     <div><h4>Workers</h4><a href="#workers">WhatsApp Worker</a><a href="#workers">Voice &amp; Receptionist</a><a href="#workers">Reviews &amp; Google</a><a href="#workers">Social, SEO &amp; Ads</a></div>
-    <div><h4>Company</h4><a href="#industries">Industries</a><a href="#pricing">Pricing</a><a href="#audit">Free Lead Audit</a><a href="#faq">FAQ</a></div>
+    <div><h4>Company</h4><a href="#industries">Industries</a><a href="#countries">Countries served</a>
+    <a href="#countries">Countries</a><a href="#pricing">Pricing</a><a href="#audit">Free Lead Audit</a><a href="#faq">FAQ</a></div>
     <div><h4>Legal</h4><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Notice</a><p class="micro">Partner services are provided under the partner's own terms.</p></div>
   </div>
   <p class="micro center">© <span id="year"></span> Scayllo. Referral disclosure: partner links may earn Scayllo a commission at no extra cost to you.</p>
