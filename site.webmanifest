@@ -1,17 +1,74 @@
 {
-  "name": "Scayllo",
+  "name": "Scayllo — Practical AI Services",
   "short_name": "Scayllo",
-  "description": "Practical AI services in your language \u2014 enquiry and register-interest.",
-  "start_url": "/",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "description": "Practical AI services in your language — enquiry and register-interest for AI workers, transcription, subtitles, voice agents and more.",
+  "lang": "en",
+  "dir": "ltr",
   "display": "standalone",
+  "orientation": "portrait-primary",
   "background_color": "#070a08",
   "theme_color": "#070a08",
+  "categories": [
+    "business",
+    "productivity",
+    "utilities"
+  ],
   "icons": [
+    {
+      "src": "icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
     {
       "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "All services",
+      "short_name": "Services",
+      "url": "/#services",
+      "description": "See all Scayllo services"
+    },
+    {
+      "name": "Languages & voice",
+      "short_name": "Languages",
+      "url": "/#languages",
+      "description": "32 planned transcription, subtitle and voice languages"
+    },
+    {
+      "name": "Register interest",
+      "short_name": "Register",
+      "url": "/#register",
+      "description": "Register interest on WhatsApp"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "og-image.svg",
+      "sizes": "1200x630",
+      "type": "image/svg+xml",
+      "form_factor": "wide",
+      "label": "Scayllo — practical AI services in your language"
     }
   ]
 }

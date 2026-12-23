@@ -69,3 +69,28 @@ if (form) {
   });
 }
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// PWA: service worker (offline shell) + install prompt.
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+}
+let deferredInstallPrompt = null;
+const installBtn = document.getElementById("install-app");
+const installHelp = document.getElementById("install-help");
+const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  if (installBtn && !isStandalone) installBtn.hidden = false;
+});
+if (installBtn) {
+  installBtn.addEventListener("click", async () => {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    installBtn.hidden = true;
+  });
+}
+window.addEventListener("appinstalled", () => { if (installBtn) installBtn.hidden = true; if (installHelp) installHelp.hidden = true; });
+if (installHelp && !isStandalone && /iphone|ipad|ipod/i.test(navigator.userAgent)) installHelp.hidden = false;

@@ -25,6 +25,10 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
 <link rel="manifest" href="site.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Scayllo">
 <link rel="preload" href="styles.css" as="style">
 <link rel="dns-prefetch" href="https://wa.me">
 <link rel="dns-prefetch" href="https://app.getgabs.com">
@@ -55,7 +59,9 @@
       <div class="cta-row">
         <a class="btn" href="#register">Register Interest</a>
         <a class="btn btn-ghost" href="#services">See all services</a>
+        <button class="btn btn-ghost" id="install-app" type="button" hidden>Install Scayllo app</button>
       </div>
+      <p class="micro" id="install-help" hidden>On iPhone/iPad: tap Share, then “Add to Home Screen” to install Scayllo.</p>
       <p class="micro"><strong>Current status:</strong> enquiries and free-audit requests are open for Scayllo AI Workers. The other services on this page are <strong>register-interest only</strong> while company, partner and payment setup is completed. Nothing is sold on this website today, and no start date is promised.</p>
       <div class="lang-row"><span>English</span><span>Hindi</span><span>Punjabi</span><span>Spanish</span><span>Arabic</span><span>+ 27 more planned</span></div>
     </div>
