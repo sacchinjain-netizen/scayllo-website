@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Scayllo — practical AI services in your language">
+<rect width="1200" height="630" fill="#070a08"/>
+<circle cx="1050" cy="60" r="320" fill="#b6f34a" opacity="0.14"/>
+<text x="80" y="190" font-family="Arial,sans-serif" font-size="92" font-weight="bold" fill="#f2f6ef">Scayllo<tspan fill="#b6f34a">.</tspan></text>
+<text x="80" y="300" font-family="Arial,sans-serif" font-size="54" font-weight="bold" fill="#f2f6ef">Practical AI services,</text>
+<text x="80" y="370" font-family="Arial,sans-serif" font-size="54" font-weight="bold" fill="#b6f34a">in your language.</text>
+<text x="80" y="470" font-family="Arial,sans-serif" font-size="32" fill="#a9b8a6">AI workers · transcription · subtitles · voice agents</text>
+<text x="80" y="525" font-family="Arial,sans-serif" font-size="32" fill="#a9b8a6">32 planned languages · register interest</text>
+</svg>

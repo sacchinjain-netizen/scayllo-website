@@ -1,0 +1,17 @@
+{
+  "name": "Scayllo",
+  "short_name": "Scayllo",
+  "description": "Practical AI services in your language \u2014 enquiry and register-interest.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070a08",
+  "theme_color": "#070a08",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
