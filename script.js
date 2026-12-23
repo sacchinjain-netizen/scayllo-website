@@ -1,6 +1,5 @@
 // Scayllo — static site behaviour. No backend, no tracking by default.
 const INDUSTRIES = [
-  ["real-estate","🏠 Real Estate Agencies & Brokers","Portal and WhatsApp enquiries arrive at night; slow replies lose viewings.","Qualifies budget, area, ready vs off-plan and timeline, shares matching options, books viewings and hands hot leads to the agent.",["Enquiry received on WhatsApp","Budget / area / timeline asked","Viewing slot offered and booked","Agent gets a clean summary"]],
   ["restaurants","🍽️ Restaurants, Cafés & Cloud Kitchens","Peak-hour calls go unanswered and table bookings are lost.","Answers menu and timing questions, takes table bookings, shares location and offers, and asks for reviews after the visit.",["Call or WhatsApp enquiry","Menu / booking question answered","Table reserved + reminder","Review request sent"]],
   ["clinics","🩺 Clinics, Dental & Aesthetic","Reception is busy; appointment and follow-up requests slip.","Books and reschedules appointments, sends reminders to cut no-shows, answers routine questions and hands medical questions to your team.",["Appointment request received","Slot booked / rescheduled","Reminder sent","Human handover for medical queries"]],
   ["salons-fitness","💇 Salons, Spas, Fitness & Gyms","Trial and membership enquiries need fast, friendly follow-up.","Books services and trial sessions, answers price and timing questions, sends reminders and rebooking nudges.",["Enquiry received","Service / trial booked","Reminder sent","Rebooking follow-up"]],
@@ -26,7 +25,7 @@ if (nav && grid) {
     const card = document.createElement('article');
     card.className = 'card industry-card';
     card.id = id;
-    card.innerHTML = `<h3>${title}</h3><p class="pain">${pain}</p><p>${role}</p><ol>${steps.map(s => `<li>${s}</li>`).join('')}</ol><a href="#audit">Get this playbook →</a>`;
+    card.innerHTML = `<h3>${title}</h3><p class="pain">${pain}</p><p>${role}</p><ol>${steps.map(s => `<li>${s}</li>`).join('')}</ol><a href="#register">Register interest →</a>`;
     grid.appendChild(card);
   });
 }
@@ -47,16 +46,25 @@ if (toggle && mainNav) {
   mainNav.addEventListener('click', e => { if (e.target.tagName === 'A') mainNav.classList.remove('open'); });
 }
 
-// Audit form: no backend — opens WhatsApp or email with details pre-filled.
+// Register-interest form: no backend — opens WhatsApp with details pre-filled. Nothing is stored.
 const form = document.getElementById('audit-form');
 function auditText() {
   const d = new FormData(form);
-  return `Hi Scayllo, I want a free AI lead audit.\nName: ${d.get('name')}\nBusiness: ${d.get('business')}\nIndustry: ${d.get('industry')}\nCountry: ${d.get('country')}\nPhone/WhatsApp: ${d.get('phone')}\nEnquiries today: ${d.get('message') || '-'}`;
+  const services = d.getAll('service').join(', ') || '-';
+  return `Hi Scayllo, I want to register interest / enquire.
+Name: ${d.get('name')}
+Business/organisation: ${d.get('business') || '-'}
+I am a: ${d.get('audience')}
+Country: ${d.get('country')}
+Services: ${services}
+Preferred language: ${d.get('language') || '-'}
+Problem to solve: ${d.get('message') || '-'}
+I understand this is register-interest/enquiry only and nothing is bought or booked today.`;
 }
 if (form) {
   form.addEventListener('submit', e => {
     e.preventDefault();
-    document.getElementById('form-note').textContent = 'Opening WhatsApp with your audit request pre-filled…';
+    document.getElementById('form-note').textContent = 'Opening WhatsApp with your register-interest message pre-filled…';
     window.open('https://wa.me/919779752889?text=' + encodeURIComponent(auditText()), '_blank', 'noopener');
   });
 }

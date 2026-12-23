@@ -44,3 +44,9 @@ footer{border-top:1px solid var(--border);padding:2.5rem clamp(1rem,4vw,3rem)}.f
 
 .country-grid{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0}.country-grid span{border:1px solid var(--border);background:var(--panel);border-radius:999px;padding:.45rem .95rem;font-weight:700}.country-grid span:hover{border-color:var(--lime)}
 #countries{scroll-margin-top:90px}
+
+.check-field{border:1px solid var(--border);border-radius:12px;padding:.9rem;display:grid;gap:.45rem}
+.check-field legend{font-weight:800;padding:0 .4rem}
+.check-field label{display:flex;gap:.55rem;align-items:flex-start;font-weight:600;color:var(--muted)}
+.check-field input{width:auto;margin-top:.35rem;accent-color:var(--lime)}
+#services,#new,#languages,#industries,#countries,#ads,#register,#faq{scroll-margin-top:90px}
