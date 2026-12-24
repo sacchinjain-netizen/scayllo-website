@@ -1,6 +1,6 @@
 // Scayllo service worker — offline app shell. Same-origin GET only.
-const CACHE = "scayllo-shell-v1";
-const SHELL = ["/", "/index.html", "/styles.css", "/script.js", "/site.webmanifest", "/icon.svg", "/icon-192.svg", "/icon-512.svg", "/icon-maskable-512.svg", "/offline.html", "/privacy.html", "/terms.html"];
+const CACHE = "scayllo-shell-v2";
+const SHELL = ["/", "/index.html", "/styles.css", "/script.js", "/site.webmanifest", "/logo.svg", "/icon.svg", "/icon-192.svg", "/icon-512.svg", "/icon-maskable-512.svg", "/og-image.svg", "/offline.html", "/privacy.html", "/terms.html"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });

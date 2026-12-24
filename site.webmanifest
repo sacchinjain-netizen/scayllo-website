@@ -1,10 +1,10 @@
 {
-  "name": "Scayllo — Practical AI Services",
+  "name": "Scayllo \u2014 Practical AI Services",
   "short_name": "Scayllo",
   "id": "/",
   "start_url": "/?source=pwa",
   "scope": "/",
-  "description": "Practical AI services in your language — enquiry and register-interest for AI workers, transcription, subtitles, voice agents and more.",
+  "description": "Practical AI services in your language \u2014 enquiry and register-interest for AI workers, transcription, subtitles, voice agents and more.",
   "lang": "en",
   "dir": "ltr",
   "display": "standalone",
@@ -36,8 +36,8 @@
       "purpose": "maskable"
     },
     {
-      "src": "icon.svg",
-      "sizes": "any",
+      "src": "logo.svg",
+      "sizes": "1080x1080",
       "type": "image/svg+xml",
       "purpose": "any"
     }
@@ -68,7 +68,7 @@
       "sizes": "1200x630",
       "type": "image/svg+xml",
       "form_factor": "wide",
-      "label": "Scayllo — practical AI services in your language"
+      "label": "Scayllo logo"
     }
   ]
 }
