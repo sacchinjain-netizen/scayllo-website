@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="stylesheet" href="styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scayllo.com/missed-enquiry-audit.html#webpage","url":"https://scayllo.com/missed-enquiry-audit.html","name":"Free Missed-Enquiry Audit Demo","description":"Interactive estimate of missed or late-answered business enquiries, with a leak score and practical fixes. Free demo, register-interest only, no Scayllo checkout or prices.","isPartOf":{"@type":"WebSite","url":"https://scayllo.com/","name":"Scayllo"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the Scayllo missed-enquiry audit demo?","acceptedAnswer":{"@type":"Answer","text":"A free interactive estimate. You enter enquiries per week, how many are missed or answered late, average order value and close rate. It shows a leak score and three practical fixes. Your answers stay in your browser."}},{"@type":"Question","name":"Can I pay Scayllo on this page?","acceptedAnswer":{"@type":"Answer","text":"No. There is no Scayllo price or checkout today, on purpose, until company and payment setup is ready. You can use the free demo, register interest, or buy a partner tool through a disclosed partner link where the partner bills and supports you directly."}},{"@type":"Question","name":"How does the partner route work?","acceptedAnswer":{"@type":"Answer","text":"After the free audit, Scayllo may recommend a partner tool such as a shared inbox or lead-qualifier. You buy from the partner, the partner delivers, supports and bills you, and Scayllo may earn a commission at no extra cost to you. Scayllo setup help is register-interest only for now."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://scayllo.com/missed-enquiry-audit.html#webpage","url":"https://scayllo.com/missed-enquiry-audit.html","name":"Free Missed-Enquiry Audit Demo","description":"Interactive estimate of missed or late-answered business enquiries, with a leak score and practical fixes. Free demo, register-interest only, no Scayllo checkout or prices.","isPartOf":{"@type":"WebSite","url":"https://scayllo.com/","name":"Scayllo"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the Scayllo missed-enquiry audit demo?","acceptedAnswer":{"@type":"Answer","text":"A free interactive estimate. You enter enquiries per week, how many are missed or answered late, average order value and close rate. It shows a leak score and three practical fixes. Your answers and score stay in your browser and are not sent to analytics; anonymous page-view and click counts only."}},{"@type":"Question","name":"Can I pay Scayllo on this page?","acceptedAnswer":{"@type":"Answer","text":"No. There is no Scayllo price or checkout today, on purpose, until company and payment setup is ready. You can use the free demo, register interest, or buy a partner tool through a disclosed partner link where the partner bills and supports you directly."}},{"@type":"Question","name":"How does the partner route work?","acceptedAnswer":{"@type":"Answer","text":"After the free audit, Scayllo may recommend a partner tool such as a shared inbox or lead-qualifier. You buy from the partner, the partner delivers, supports and bills you, and Scayllo may earn a commission at no extra cost to you. Scayllo setup help is register-interest only for now."}}]}]}</script>
 <style>
 .audit{max-width:980px;margin:0 auto;padding:2.5rem 1.2rem 4rem}
 .audit h1{font-size:clamp(2rem,5vw,3.4rem)}
@@ -27,6 +27,7 @@ label{display:block;font-weight:700;margin:1rem 0 .35rem}
 label span{color:var(--muted);font-weight:400;font-size:.92rem}
 input[type=number],select{width:100%;padding:.75rem;border-radius:10px;border:1px solid var(--border);background:var(--panel2);color:var(--text);font-size:1rem}
 input[type=range]{width:100%;accent-color:var(--lime)}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:700;margin:1rem 0 .35rem}legend span{color:var(--muted);font-weight:400;font-size:.92rem}
 .checks{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
 .checks label{margin:0;font-weight:600;border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;cursor:pointer;background:var(--panel2)}
 .checks input{accent-color:var(--lime)}
@@ -49,20 +50,20 @@ input[type=range]{width:100%;accent-color:var(--lime)}
 <main class="audit">
 <p class="pill">Free demo • 2 minutes • No payment</p>
 <h1>How many enquiries are you <em style="color:var(--lime);font-style:normal">missing</em>?</h1>
-<p class="lead">Most small businesses don't need more leads first — they need to answer the enquiries they already get, fast, in one place. Answer 6 questions and see your leak score. Your answers stay in your browser; nothing is sent anywhere unless you tap WhatsApp.</p>
+<p class="lead">Most small businesses don't need more leads first — they need to answer the enquiries they already get, fast, in one place. Answer 7 questions and see your leak score — it updates live as you type. Your answers and score stay in your browser and are never sent to analytics; they only reach us if you tap WhatsApp and send the message.</p>
 
 <div class="grid">
 <section class="card" aria-label="Audit questions">
 <h2>1. Your enquiries</h2>
-<label>Enquiries per week <span>(calls, WhatsApp, Instagram, Google, website — all together)</span></label>
+<label for="perWeek">Enquiries per week <span>(calls, WhatsApp, Instagram, Google, website — all together)</span></label>
 <input type="number" id="perWeek" min="0" max="10000" value="40">
-<label>Missed or answered late: <b id="missedPctLabel">30%</b> <span>(after 1 hour counts as late)</span></label>
+<label for="missedPct">Missed or answered late: <b id="missedPctLabel">30%</b> <span>(after 1 hour counts as late)</span></label>
 <input type="range" id="missedPct" min="0" max="90" value="30">
-<label>Average order / job value</label>
-<div style="display:flex;gap:.5rem"><select id="currency" style="width:110px"><option value="₹">₹ INR</option><option value="$">$ USD</option><option value="£">£ GBP</option><option value="€">€ EUR</option></select><input type="number" id="orderValue" min="0" value="5000"></div>
-<label>Of enquiries you answer well, how many become customers? <b id="closeLabel">20%</b></label>
+<label for="orderValue">Average order / job value</label>
+<div style="display:flex;gap:.5rem"><select id="currency" aria-label="Currency" style="width:110px"><option value="₹">₹ INR</option><option value="$">$ USD</option><option value="£">£ GBP</option><option value="€">€ EUR</option></select><input type="number" id="orderValue" min="0" max="100000000" value="5000"></div>
+<label for="closePct">Of enquiries you answer well, how many become customers? <b id="closeLabel">20%</b></label>
 <input type="range" id="closePct" min="1" max="90" value="20">
-<label>Where do enquiries arrive? <span>(tick all)</span></label>
+<fieldset><legend>Where do enquiries arrive? <span>(tick all)</span></legend>
 <div class="checks" id="channels">
 <label><input type="checkbox" value="WhatsApp" checked> WhatsApp</label>
 <label><input type="checkbox" value="Phone calls" checked> Phone calls</label>
@@ -70,10 +71,10 @@ input[type=range]{width:100%;accent-color:var(--lime)}
 <label><input type="checkbox" value="Google"> Google</label>
 <label><input type="checkbox" value="Website form"> Website form</label>
 <label><input type="checkbox" value="Email"> Email</label>
-</div>
-<label>How fast do you usually reply?</label>
+</div></fieldset>
+<label for="replySpeed">How fast do you usually reply?</label>
 <select id="replySpeed"><option value="0">Within 5 minutes</option><option value="1">Within 1 hour</option><option value="2" selected>Same day</option><option value="3">Next day or later</option><option value="4">Some never get a reply</option></select>
-<label>Do you follow up if they go quiet?</label>
+<label for="followUp">Do you follow up if they go quiet?</label>
 <select id="followUp"><option value="0">Yes — a set routine (day 0 / 2 / 5)</option><option value="1" selected>Sometimes, if I remember</option><option value="2">No follow-up</option></select>
 <p style="margin-top:1.3rem"><button class="btn" id="calcBtn" type="button">Show my result</button></p>
 <p class="micro">Demo estimate only, using your numbers. Not a promise of leads, sales or income.</p>
@@ -83,8 +84,8 @@ input[type=range]{width:100%;accent-color:var(--lime)}
 <h2>2. Your result</h2>
 <p class="muted" style="margin:0">Enquiry leak score</p>
 <div class="big"><span id="score">–</span><span style="font-size:1.1rem;color:var(--muted)"> / 100</span></div>
-<div class="meter"><i id="meterFill"></i></div>
-<p id="verdict" class="muted">Tap “Show my result”.</p>
+<div class="meter" id="meter" role="meter" aria-label="Enquiry leak score" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="meterFill"></i></div>
+<p id="verdict" class="muted" aria-live="polite">Your result updates live as you answer.</p>
 <div class="stat"><span>Missed / late enquiries per month</span><b id="missedMonth">–</b></div>
 <div class="stat"><span>Possible extra customers / month*</span><b id="extraCustomers">–</b></div>
 <div class="stat"><span>Possible extra revenue / month*</span><b id="extraRevenue">–</b></div>
@@ -112,23 +113,23 @@ input[type=range]{width:100%;accent-color:var(--lime)}
 <h2>Quick answers</h2>
 <p><strong>Is this a real audit?</strong> <span class="muted">It's a demo estimate from your numbers. The free WhatsApp audit looks at your actual enquiry flow.</span></p>
 <p><strong>How many ways can I pay Scayllo today?</strong> <span class="muted">Zero — on purpose. Free demo/audit/tools now, partner tools billed by partners, Scayllo setup later after company + payment are ready.</span></p>
-<p><strong>Do you store my answers?</strong> <span class="muted">No. Calculations happen in your browser. Only what you choose to send on WhatsApp reaches us.</span></p>
+<p><strong>Do you store my answers?</strong> <span class="muted">No. Calculations happen in your browser; your answers, score and WhatsApp message are never sent to analytics (only anonymous page-view and click counts). Only what you choose to send on WhatsApp reaches us.</span></p>
 </section>
 <p class="micro" style="margin-top:2rem">© Scayllo. Education/demo only — no guaranteed leads, sales or income. Partner links may earn Scayllo a commission at no extra cost to you.</p>
 </main>
 <script>
 var $=function(id){return document.getElementById(id)};
 function fmt(n){return Math.round(n).toLocaleString('en-IN')}
-function calc(){
- var perWeek=Math.max(0,+$('perWeek').value||0), missedPct=+$('missedPct').value,
- order=Math.max(0,+$('orderValue').value||0), closePct=+$('closePct').value,
+function calc(sendEvent){
+ var perWeek=Math.min(10000,Math.max(0,+$('perWeek').value||0)), missedPct=Math.min(90,Math.max(0,+$('missedPct').value||0)),
+ order=Math.min(100000000,Math.max(0,+$('orderValue').value||0)), closePct=Math.min(90,Math.max(1,+$('closePct').value||1)),
  cur=$('currency').value, reply=+$('replySpeed').value, follow=+$('followUp').value;
  var channels=[].slice.call(document.querySelectorAll('#channels input:checked')).map(function(c){return c.value});
  $('missedPctLabel').textContent=missedPct+'%'; $('closeLabel').textContent=closePct+'%';
  var missedMonth=perWeek*4.33*missedPct/100;
  var extraCust=missedMonth*0.5*closePct/100, extraRev=extraCust*order;
  var score=Math.min(100,Math.round(missedPct*0.9+reply*7+follow*8+Math.max(0,channels.length-2)*4));
- $('score').textContent=score; $('meterFill').style.width=score+'%';
+ $('score').textContent=score; $('meterFill').style.width=score+'%'; $('meter').setAttribute('aria-valuenow',score);
  $('verdict').textContent=score<25?'Low leak — keep replies fast and tracked.':score<50?'Moderate leak — faster replies and follow-up should pay.':score<75?'Serious leak — enquiries are likely going to faster competitors.':'Critical leak — fix reply speed and one-inbox tracking before buying more leads.';
  $('missedMonth').textContent=fmt(missedMonth);
  $('extraCustomers').textContent='≈ '+extraCust.toFixed(1);
@@ -140,15 +141,17 @@ function calc(){
  if(channels.indexOf('Phone calls')>-1)fixes.push('<strong>Missed-call text-back:</strong> every missed call should instantly get a WhatsApp: “Sorry we missed you — how can we help?”');
  if(channels.indexOf('WhatsApp')>-1&&fixes.length<3)fixes.push('<strong>WhatsApp basics:</strong> click-to-chat link + QR everywhere, catalogue with clear prices, labels for new / waiting / won.');
  fixes.push('<strong>Qualify fast:</strong> ask budget, need and timeline in the first chat so serious buyers get priority.');
+ fixes.push('<strong>Track every enquiry:</strong> one simple list with date, channel, status and next follow-up — reviewed daily, so nobody is forgotten.');
+ fixes.push('<strong>Weekly leak check:</strong> count missed calls and unanswered chats every week; if the number rises, fix reply cover before spending on more leads.');
  $('fixes').innerHTML=fixes.slice(0,3).map(function(f){return '<li>'+f+'</li>'}).join('');
  var msg='Hi Scayllo, I tried the missed-enquiry audit demo. Leak score '+score+'/100, about '+fmt(missedMonth)+' missed/late enquiries a month ('+channels.join(', ')+'). Please do my free audit.';
  $('waBtn').href='https://wa.me/919779752889?text='+encodeURIComponent(msg);
- if(window.gtag)gtag('event','audit_demo_result',{score:score});
- if(window.fbq)fbq('trackCustom','audit_demo_result');
+ if(sendEvent){if(window.gtag)gtag('event','audit_demo_result');if(window.fbq)fbq('trackCustom','audit_demo_result');}
 }
-$('calcBtn').addEventListener('click',calc);
-['perWeek','missedPct','orderValue','closePct','currency','replySpeed','followUp'].forEach(function(id){$(id).addEventListener('input',function(){$('missedPctLabel').textContent=$('missedPct').value+'%';$('closeLabel').textContent=$('closePct').value+'%'})});
-document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.href||'';var ev=h.includes('wa.me')?'whatsapp_click':(h.includes('tools.scayllo')?'tools_click':null);if(ev&&window.gtag)gtag('event',ev,{link_url:h});if(ev&&window.fbq)fbq('trackCustom',ev);});
+$('calcBtn').addEventListener('click',function(){calc(true)});
+['perWeek','missedPct','orderValue','closePct','currency','replySpeed','followUp'].forEach(function(id){$(id).addEventListener('input',function(){calc()});$(id).addEventListener('change',function(){calc()})});
+document.querySelectorAll('#channels input').forEach(function(c){c.addEventListener('change',function(){calc()})});
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.href||'';var ev=h.includes('wa.me')?'whatsapp_click':(h.includes('tools.scayllo')?'tools_click':null);if(ev&&window.gtag)gtag('event',ev);if(ev&&window.fbq)fbq('trackCustom',ev);});
 calc();
 </script>
 </body>
